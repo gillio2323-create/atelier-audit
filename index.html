@@ -840,7 +840,7 @@ function showAuth(mode,info){document.body.classList.add('locked');const b=$('au
  reset:`<h1>Mot de passe oublié</h1><p class="mut" style="margin:0">Saisissez votre e-mail : vous recevrez un lien pour choisir un nouveau mot de passe.</p>
   <form id="fReset" class="gform" style="padding:0"><div><label for="rE">E-mail</label><input id="rE" type="email" required></div><div id="gErr" role="alert"></div><button class="acc" type="submit">Envoyer le lien</button></form><a href="#" id="toLogin" class="small">Retour à la connexion</a>`,
  newpass:`<h1>Nouveau mot de passe</h1><form id="fNew" class="gform" style="padding:0"><div><label for="nP">Nouveau mot de passe</label><input id="nP" type="password" minlength="8" autocomplete="new-password" required></div><div id="gErr" role="alert"></div><button class="acc" type="submit">Enregistrer</button></form>`,
- nocab:`<h1>Bienvenue${ME.name?' '+esc(ME.name):''}</h1><p>Votre compte n'est rattaché à aucun cabinet actif. Demandez à l'administrateur de votre cabinet de vous envoyer un lien d'invitation.</p>
+ nocab:`<h1>Bienvenue cher auditeur</h1><p>Votre compte n'est rattaché à aucun cabinet actif. Demandez à l'administrateur de votre cabinet de vous envoyer un lien d'invitation.</p>
   ${PLAT?`<form id="fMine" class="gform" style="padding:0"><div><label for="mN">Créer mon propre cabinet</label><input id="mN" placeholder="Nom du cabinet" required></div><button class="acc" type="submit">Créer et entrer</button></form><button id="toPlat">Ouvrir l'espace plateforme</button>`:''}<button id="aOut">Se déconnecter</button>`,
  msg:`<h1>${esc(inv.t||'')}</h1><p>${esc(inv.m||'')}</p>${inv.back?'<button id="toLogin">Retour à la connexion</button>':''}`};
  b.innerHTML=F[mode]||F.login;b.classList.remove('shake');
